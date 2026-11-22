@@ -83,7 +83,7 @@ def load_data():
                 DATA["rates"] = loaded["rates"]
             if loaded.get("stars_rates"):
                 DATA["stars_rates"] = loaded["stars_rates"]
-            logger.info(f"✅ Данные загружены: {len(DATA['users'])} польз., {len(DATA['orders'])} заказов")
+            logger.info(f"✅ Данные загружены успешно: {len(DATA['users'])} польз., {len(DATA['orders'])} заказов")
         except Exception as e:
             logger.error(f"Ошибка загрузки данных: {e}")
     else:
